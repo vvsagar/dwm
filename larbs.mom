@@ -160,7 +160,7 @@ To type capital letters, hold down the \f(CWShift\fP key\(emthat might sound lik
 .ITEM
 \f(CWMod+E\fP \(en abook (contacts, addressbook, emails)
 .ITEM
-\f(CWMod+m\fP \(en ncmpcpp (music player)
+\f(CWMod+m\fP \(en rmpc (music player)
 .ITEM
 \f(CWMod+w\fP \(en Web browser (LibreWolf by default)
 .ITEM
@@ -230,10 +230,10 @@ There are nine tags, active tags are highlighted in the top left.
 .LIST OFF
 .HEADING 2 "Audio"
 .PP
-I use ncmpcpp as a music player, which is a front end for mpd.
+I use rmpc as a music player, which is a front end for mpd.
 .LI
 .ITEM
-\f(CWMod+m\fP \(en ncmpcpp, the music player
+\f(CWMod+m\fP \(en rmpc, the music player
 .ITEM
 \f(CWMod+.\fP \(en Next track
 .ITEM
@@ -334,7 +334,7 @@ You may also want to install \f(CWpam-gnupg-git\fP, which can be set up to autom
 By default, mpd, the music daemon assumes that \f(CW~/Music\fP is your music directory.
 This can be changed in \f(CW~/.config/mpd/mpd.conf\fP.
 When you add music to your music folder, you may have to run \f(CWmpc up\fP in the terminal to update the database.
-mpd is controlled by ncmpcpp, which is accessible by \f(CWMod+m\fP.
+mpd is controlled by rmpc, which is accessible by \f(CWMod+m\fP.
 .HEADING 2 "How do I update LARBS?"
 .PP
 LARBS is deployed as a git repository in your home directory.
